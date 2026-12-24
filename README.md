@@ -1,5 +1,16 @@
-## Next.js App Router Course - Starter
+# Next.js Dashboard (App Router)
 
-This is the starter template for the Next.js App Router Course. It contains the starting code for the dashboard application.
+A dashboard application built with the Next.js App Router, TypeScript and Tailwind CSS.
 
-For more information, see the [course curriculum](https://nextjs.org/learn) on the Next.js Website.
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000
+
+## Tech stack
+
+Next.js (App Router), React, TypeScript, Tailwind CSS
